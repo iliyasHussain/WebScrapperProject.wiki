@@ -12,9 +12,7 @@
 * Look for keyword "Alexa", "Fire TV", "Echo", "Amazon" etc.
 * If the article contains the flagged keywords with respect to current date, the article will be flagged.
 * Once all the articles are flagged with the current date, initiate and send email to set of people in the list of specified alias.
-* Flag the article for multiple keywords such as - "Amazon", "Echo". 
-* Create the same instance for other top technology sites.
-* Plan to run the scheduled cron job from either Cloud machine or DJS. - ETA - 8/31.
+* Run the scheduled cron job from either Cloud machine/DJS or Create a Jenkins schedule to trigger the script automatically.
 
 **Consumer's of this report:**
 The email report which will be generated periodically will be used by IN Managed team who supports Marketing skills for US locale to see if the articles contain an reviews and needs attention on the skills.
