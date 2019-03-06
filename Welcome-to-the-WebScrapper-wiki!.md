@@ -14,5 +14,5 @@
 * Once all the articles are flagged with the current date, initiate and send email to set of people in the list of specified alias.
 * Run the scheduled cron job from either Cloud machine/DJS or Create a Jenkins schedule to trigger the script automatically.
 
-**Consumer's of this report:**
+**Consumers of this report:**
 The email report which will be generated periodically will be used by IN Managed team who supports Marketing skills for US locale to see if the articles contain an reviews and needs attention on the skills.
